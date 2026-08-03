@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Realtime Weather App</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+<h1>🌤 Weather Realtime</h1>
+
+<p>ตรวจสอบสภาพอากาศทั่วโลก</p>
+
+
+<div class="search">
+
+<input 
+id="lat"
+placeholder="Latitude เช่น 13.7563">
+
+<input 
+id="lon"
+placeholder="Longitude เช่น 100.5018">
+
+
+<button onclick="getWeather()">
+ค้นหา
+</button>
+
+
+<button onclick="getLocation()">
+📍 ตำแหน่งของฉัน
+</button>
+
+</div>
+
+
+
+<div class="weather-card">
+
+
+<h2 id="location">
+ตำแหน่ง
+</h2>
+
+
+<div class="temperature">
+
+<span id="temp">
+--
+</span>
+
+°C
+
+</div>
+
+
+<div class="info">
+
+<p>
+🌬 ความเร็วลม :
+<span id="wind">
+--
+</span>
+km/h
+</p>
+
+
+<p>
+💧 เวลา :
+<span id="time">
+--
+</span>
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
